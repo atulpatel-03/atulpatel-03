@@ -101,13 +101,6 @@ Scheduling and seat-booking apps built in TypeScript, covering real-world flows 
 | **AI engineering** | Agent loops and tool design, triage-then-act pipelines, model gateways, evals and LLM observability, MCP |
 | **AI-native workflow** | Claude Code and Cursor agent teams, skills and hooks, plan-first development, verification on real environments |
 
-### 📈 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=atulpatel-03&show_icons=true&hide_border=true&theme=transparent&title_color=00b386&icon_color=00b386&text_color=8b949e&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atulpatel-03&layout=compact&hide_border=true&theme=transparent&title_color=00b386&text_color=8b949e" height="165" alt="Top languages" />
-</p>
-
 ### 🤝 Let's talk
 
 I'm interested in **AI platform, forward-deployed and senior full-stack roles**, where shipping fast and owning it in production both matter.
