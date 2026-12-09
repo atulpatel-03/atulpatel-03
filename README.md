@@ -8,8 +8,6 @@
 
 <p>
   <a href="https://www.linkedin.com/in/atulpatel-132a901ab"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/atulpatel_03"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://portfolio-phi-murex-3e8mu0s31j.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00B386?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Bangalore-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore" />
 </p>
 
@@ -115,9 +113,7 @@ Scheduling and seat-booking apps built in TypeScript, covering real-world flows 
 I'm interested in **AI platform, forward-deployed and senior full-stack roles**, where shipping fast and owning it in production both matter.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/atulpatel-132a901ab"><b>LinkedIn</b></a> ·
-  <a href="https://x.com/atulpatel_03"><b>X / Twitter</b></a> ·
-  <a href="https://portfolio-phi-murex-3e8mu0s31j.vercel.app"><b>Portfolio</b></a>
+  <a href="https://www.linkedin.com/in/atulpatel-132a901ab"><b>LinkedIn</b></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00b386,100:0f172a&section=footer" width="100%" alt="" />
