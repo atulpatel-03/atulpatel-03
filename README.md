@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:00b386&text=Atul%20Patel&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Builder%20at%20heart%20%C2%B7%20Full-stack%20%C2%B7%20AI-native%20engineer&descAlignY=58&descSize=16" alt="Atul Patel" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:00b386&text=Atul%20Patel&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Full-stack%20%C2%B7%20AI%20Engineer&descAlignY=58&descSize=16" alt="Atul Patel" width="100%" />
 
 <a href="https://github.com/atulpatel-03">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=00B386&center=true&vCenter=true&width=640&lines=I+ship+production+systems+end+to+end.;Backend+%C2%B7+Frontend+%C2%B7+Security+%C2%B7+Cloud+%C2%B7+AI+agents;One+engineer%2C+working+like+a+whole+team." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=00B386&center=true&vCenter=true&width=640&lines=I+design+the+system+and+write+the+code.;Backend+%C2%B7+Frontend+%C2%B7+Cloud+%C2%B7+Security+%C2%B7+AI;Using+AI+to+go+faster%2C+not+to+cut+corners." alt="Typing intro" />
 </a>
 
 <p>
@@ -17,9 +17,11 @@
 
 ### 👋 About me
 
-I'm a **senior full-stack engineer and builder** working on **AI platforms in production**. I take problems from a blank page to a running system: architecture, backend, frontend, cloud, security reviews, and the on-call that comes after.
+Hey, I'm Atul. I'm a senior software engineer in Bangalore, and most of my work sits where product engineering meets AI.
 
-I build **with AI, not just around it.** I run agent teams that plan, build, review and test alongside me, so I can ship the work of a whole squad without lowering the quality bar. I also work **forward-deployed**: I sit with the teams who use what I build, find where it hurts, and ship the fix.
+I like owning things end to end. I'll sketch the architecture, build the backend and the UI, set up the infra and CI, think through the security side, and stay on call once it's live. I've written code by hand for years and I still do. That's also why AI works so well for me: I know what good code looks like, so I can review what agents produce, catch where they go wrong, and keep the quality where it should be.
+
+Right now I work as an AI engineer on an internal AI platform. A lot of that is forward deployed work: sitting with the teams who use it, seeing where it breaks for them, and shipping the fix.
 
 ```yaml
 currently:   building an AI operations platform used across a healthtech company
